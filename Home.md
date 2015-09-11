@@ -8,7 +8,17 @@ Welcome to the phemacell wiki!
 
 ### i2b2
 
+* http://community.i2b2.org/wiki/display/getstarted/i2b2+Cell+Messaging
+
 * https://www.i2b2.org/webclient/help/tqt.html
+
+### FHIR 
+
+* http://argonaut.healthintersections.com.au/open
+
+### RDF
+
+* http://rhizomik.net/html/redefer/#XML2RDF
 
 ### JRuby
 
