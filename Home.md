@@ -1,12 +1,12 @@
 Welcome to the phemacell wiki!
 
-=== PhEMA HQMF Tools
+### PhEMA HQMF Tools
 
 * https://github.com/PheMA/phema-hqmf-generator
 
 * https://github.com/projectcypress/health-data-standards/tree/qdm_4_2_patterns
 
-=== JRuby
+### JRuby
 
 * https://github.com/jruby/jruby/wiki
 
@@ -22,7 +22,7 @@ Welcome to the phemacell wiki!
 
 * https://github.com/jruby/jruby/wiki/JavaIntegration
 
-=== Ruby Tutorial
+### Ruby Tutorial
 
 * http://ruby-doc.com/docs/ProgrammingRuby/html/index.html
 
