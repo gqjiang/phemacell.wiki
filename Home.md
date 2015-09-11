@@ -6,6 +6,10 @@ Welcome to the phemacell wiki!
 
 * https://github.com/projectcypress/health-data-standards/tree/qdm_4_2_patterns
 
+### i2b2
+
+* https://www.i2b2.org/webclient/help/tqt.html
+
 ### JRuby
 
 * https://github.com/jruby/jruby/wiki
